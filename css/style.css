@@ -1,0 +1,254 @@
+:root{
+    --color-orange-500: #ff6900;
+    --color-red-500: oklch(63.7% .237 25.331);
+    --color-orange-600: oklch(64.6% .222 41.116);
+    --color-gray-600: oklch(44.6% .03 256.802);
+    --color-secondary: #212529bf;
+}
+body, .ingredients{
+    background-color: #fff9eb;
+}
+button a{
+    cursor: pointer;
+}
+a{
+    color: var(--color-gray-600);
+}
+/* nav-bar start */
+.avatar{
+    border: var(--color-orange-600) solid 1.5px;
+}
+.nav-item .nav-link{
+    color: #212529bf;
+}
+.nav-item:hover .nav-link{
+    color: var(--color-orange-600);
+}
+/* nav-bar end */
+
+/* left side start */
+.desc-brand h2{
+    font-size: 18px;
+}
+.desc-brand p{
+    font-size: 12px;
+}
+.brand-icon{
+    width: 47px;
+    height: 47px;
+    background-image: linear-gradient(to right, var(--color-orange-500), var(--color-red-500));
+}
+.img-con{
+    max-height: 400px;
+}
+.prepTime{
+    font-size: 14px;
+}
+.badge-icon1{
+    background-color: #dbfce7;
+    color: #2c884e;
+    padding: 6px 14px;
+}
+.badge-icon2{
+    background-color: #dbeafe;
+    color: #055ccd;
+    padding: 6px 14px;
+}
+.mealName h1{
+    font-size: 24px;
+}
+.mealName p{
+    font-size: 14px;
+}
+.card-desc{
+    left: 0;
+    bottom: 10px;
+    right: 0;
+    margin: 0 30px;
+}
+.img-card{
+    background-position: cover;
+    object-fit: cover;
+    background-size: cover;
+}
+.card-desc p{
+    font-size: 12px;
+}
+.card-desc h6{
+    font-size: 14px;
+}
+.card-img-overlay{
+    margin: 30px 35px;
+}
+.card-title span{
+    font-size: 14px;
+}
+.save-Share i{
+    width: 45px;
+    height: 45px;
+    background-color: #ffedd4;
+    color: var(--color-red-500);
+    border-radius: 10px;
+}
+.save-Share i:hover{
+    background-color: #ffdeb1;
+}
+.hyper-links ul li{
+    color: var(--color-gray-600);
+    font-size: 12px;
+}
+.hyper-links .nav-link:hover{
+    color: #000;
+}
+.hyper-links .nav-link.active{
+    border-bottom: 2px solid var(--color-orange-500);
+    color: var(--color-orange-500);
+}
+/* left side end */
+
+/* ingredients &
+Instructions &
+Nutrition &
+Chef's Tips start */
+.badge-ingr,
+.badge-inst{
+    background-color: var(--color-orange-500);
+}
+.badge-inst{
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.badge-mutr{
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.badge-mutr1{
+    background-color: #ffedd4;
+}
+.badge-mutr2{
+    background-color: #fef9c2;
+}
+.badge-mutr3{
+    background-color: #dbfce7;
+}
+.badge-mutr4{
+    background-color: #dbeafe;
+}
+.badge-mutr5{
+    background-color: #ffe2e2;
+}
+.badge-mutr6{
+    background-color: #fce7f3;
+}
+.ingredients-con,
+.instructions-con,
+.nutrition-con{
+    height: 45%;
+    min-height: 30%;
+}
+.tab-pane {
+    height: 400px;
+}
+.ingredients,
+.instructions,
+.nutrition{
+    min-height: 30%;
+}
+.nutrition .inner{
+    padding-inline: 5px;
+}
+.chefT{
+    border-radius: 13px;
+    border-left: solid 4px var(--color-orange-500);
+    background-color: #fff9eb;
+    padding: 20px;
+}
+.recipe-btn{
+    padding: 12px 15px;
+    transition: all 0.3s;
+    border-radius: 12px;
+    background-image: linear-gradient(to right, var(--color-orange-500), var(--color-red-500));
+}
+.recipe-btn:hover{
+    transform: scale(1.05);
+    background-image: linear-gradient(to right, var(--color-red-500));
+}
+.myAlert p{
+    font-size: 14px;
+    padding: 0;
+    margin: 0;
+}
+.myAlert{
+    background-color: #fef2f2;
+    padding: 18px;
+    margin: 10px auto;
+    border-radius: 12px;
+    width: 87%;
+    border-left: solid 4px  rgb(243, 55, 55);
+}
+.myAlert h2{
+    color: rgb(171, 5, 5);
+}
+/* ingredients &
+Instructions &
+Nutrition &
+Chef's Tips end */
+
+/* media Q start */
+
+@media (min-width: 768px) {
+.desc-brand h2{
+    font-size: 24px;
+}
+.desc-brand p{
+    font-size: 14px;
+}
+.card-desc p{
+    font-size: 14px;
+}
+.card-desc h6{
+    font-size: 16px;
+}
+.mealName h1{
+    font-size: 36px;
+}
+.mealName p{
+    font-size: 18px;
+}
+.hyper-links ul li{
+    font-size: 16px;
+}
+.maxWidth{
+    max-width: 1240px;
+    height: 830px;
+    max-height: 830px;
+}
+.maxWidth-right{
+    height: 830px;
+    max-height: 830px;
+}
+.nutrition-con{
+    height: 60%;
+}
+.card-desc{
+    left: 10px;
+}
+.img-con{
+    max-height: 400px;
+}
+}
+@media (min-width: 991px){
+.img-con{
+    max-height: 100%;
+}
+} 
+/* media Q end */
